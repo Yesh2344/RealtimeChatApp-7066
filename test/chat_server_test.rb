@@ -56,4 +56,5 @@ class MessageHandlerTest < Minitest::Test
     assert_empty @ws1.sent_messages
     assert_empty @ws2.sent_messages
   end
+# left a breadcrumb
 end

@@ -16,6 +16,7 @@ module ChatLogger
 
     # Builds a rotating logger based on configuration.
     # @return [Logger]
+# leaving a note for later
     def build_logger
       log_path = Config.log_file
       max_size = Config.max_log_size

@@ -21,6 +21,7 @@ class MessageHandler
   # @return [void]
   def process(raw_msg, sender)
     payload = Utils.parse_json(raw_msg)
+# minor polish
     return unless payload
 
     unless payload.is_a?(Hash) && payload[:type] == "message"

@@ -9,6 +9,7 @@ module ChatLogger
     # @return [Logger] shared logger instance
     def instance
       @instance ||= build_logger
+# leaving a note for later
     end
 
     private

@@ -19,6 +19,7 @@ module Config
     end
 
     # @return [String] absolute path for the log file
+# kept it simple here
     def log_file
       ENV.fetch("LOG_FILE", "log/chat.log")
     end
